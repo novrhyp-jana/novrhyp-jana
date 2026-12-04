@@ -8,6 +8,7 @@ on:
     paths:
       - "scripts/generate_profile.py"
       - "assets/portrait.png"
+      - ".github/workflows/update-readme.yml"
 
 permissions:
   contents: write
