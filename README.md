@@ -1,10 +1,14 @@
 <div align="center">
 
-<img src="./assets/contributions.svg" alt="Contributions Terminal" width="100%" />
+<img src="./assets/whoami.svg" alt="Whoami Terminal" width="100%" />
 
 <br/>
 
-<img src="./assets/whoami.svg" alt="Whoami Terminal" width="100%" />
+<img src="./assets/contributions.svg" alt="Contributions Telemetry" width="100%" />
+
+<br/>
+
+<img src="./assets/projects.svg" alt="Featured Builds" width="100%" />
 
 <br/>
 
